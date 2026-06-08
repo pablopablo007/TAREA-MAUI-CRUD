@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RegistroUsuariosMaui.MainPage"
+             Title="Registro">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="18">
+            <Label
+                Text="Registro de Usuarios"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="Ingrese los datos del usuario"
+                FontSize="16"
+                HorizontalOptions="Center"
+                TextColor="Gray" />
+
+            <Entry
+                x:Name="NombreEntry"
+                Placeholder="Nombre" />
+
+            <Entry
+                x:Name="ApellidoEntry"
+                Placeholder="Apellido" />
+
+            <Entry
+                x:Name="CorreoEntry"
+                Keyboard="Email"
+                Placeholder="Correo" />
+
+            <Button
+                Text="Registrar"
+                BackgroundColor="#2E7D32"
+                Clicked="RegistrarButton_Clicked"
+                TextColor="White" />
+
+            <Button
+                Text="Listar usuarios"
+                BackgroundColor="#1565C0"
+                Clicked="ListarButton_Clicked"
+                TextColor="White" />
+
+            <Label
+                x:Name="MensajeLabel"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="#2E7D32" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
